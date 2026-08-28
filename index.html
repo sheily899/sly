@@ -138,8 +138,7 @@
               </g>
               <g class="diagram-node node-main">
                 <rect x="400" y="144" width="400" height="82" rx="10" />
-                <text class="node-kicker" x="600" y="174">工作台</text>
-                <text x="600" y="205">过滤 · 规范化 · 存储</text>
+                <text x="600" y="191">工作台：过滤 · 规范化 · 存储</text>
               </g>
               <g class="diagram-node">
                 <rect x="140" y="310" width="290" height="78" rx="10" />
@@ -147,8 +146,7 @@
               </g>
               <g class="diagram-node node-output">
                 <rect x="105" y="478" width="360" height="78" rx="10" />
-                <text class="node-kicker" x="285" y="508">分析输出</text>
-                <text x="285" y="539">分类 · 评分 · 销售建议</text>
+                <text x="285" y="524">分类 · 评分 · 销售建议</text>
               </g>
               <g class="diagram-node">
                 <rect x="770" y="310" width="290" height="78" rx="10" />
@@ -164,8 +162,7 @@
               </g>
               <g class="diagram-node node-state">
                 <rect x="785" y="670" width="260" height="78" rx="10" />
-                <text class="node-kicker" x="915" y="700">状态版本</text>
-                <text x="915" y="731">SQLite</text>
+                <text x="915" y="716">SQLite 状态版本</text>
               </g>
             </svg>
           </div>
@@ -238,7 +235,7 @@
         <section class="case-part case-flow shell" data-case-part>
           <div class="part-label"><span>03</span>方案链路</div>
           <div class="process-diagram querypilot-diagram" aria-label="QueryPilot 从预处理、路由、澄清到 SQL 校验和执行的查询工作流">
-            <svg viewBox="0 0 1200 720" role="img" aria-labelledby="query-flow-title query-flow-desc">
+            <svg viewBox="0 0 1200 960" role="img" aria-labelledby="query-flow-title query-flow-desc">
               <title id="query-flow-title">QueryPilot 查询工作流</title>
               <desc id="query-flow-desc">问题经过预处理后，可进入直接回复、已有结果问答或新数据查询。新查询先检索结构，信息不足时澄清，上下文完整时进入单库 Agent，生成 SQL 后校验，通过则执行，不通过则拦截并结束。</desc>
               <defs>
@@ -247,67 +244,70 @@
                 </marker>
               </defs>
               <g class="diagram-edges" marker-end="url(#query-arrow)">
-                <path d="M70 320 H135" />
-                <path d="M315 320 H350 V124 H410" />
-                <path d="M315 320 H360 V244 H410" />
-                <path d="M315 320 H410" />
-                <path d="M580 320 H645" />
-                <path d="M730 362 V500" />
-                <path class="loop-edge" d="M645 539 H610 V350 H580" />
-                <path d="M815 320 H870" />
-                <path d="M955 278 V184" />
-                <path d="M1040 145 H1100 V320" />
-                <path d="M1040 320 H1100" />
-                <path d="M580 124 V52 H1100 V320" />
-                <path d="M580 244 H1060 V320 H1100" />
+                <path d="M600 58 V100" />
+                <path d="M540 176 C470 205 390 222 255 270" />
+                <path d="M600 176 C625 300 690 455 745 620" />
+                <path d="M660 176 C820 235 945 355 985 620" />
+                <path d="M255 346 V430" />
+                <path d="M205 346 C115 420 112 525 165 620" />
+                <path class="loop-edge" d="M80 656 C20 520 45 290 170 306" />
+                <path d="M220 506 L165 620" />
+                <path d="M305 506 L425 620" />
+                <path d="M425 696 V760" />
+                <path d="M510 658 C545 735 565 810 600 860" />
+                <path d="M425 836 C470 855 520 870 578 886" />
+                <path d="M745 696 C720 780 680 835 622 886" />
+                <path d="M985 696 C900 790 770 850 622 886" />
               </g>
               <g class="edge-notes">
-                <text x="338" y="110">普通问题</text>
-                <text x="338" y="230">解读已有结果</text>
-                <text x="330" y="306">新数据查询</text>
-                <text x="596" y="306">上下文完整</text>
-                <text x="746" y="433">需要确认</text>
-                <text x="592" y="556">用户补充</text>
-                <text x="832" y="306">生成查询</text>
-                <text x="970" y="230">通过</text>
-                <text x="1048" y="306">拦截</text>
+                <text x="385" y="220">新数据查询</text>
+                <text x="658" y="370">普通问题</text>
+                <text x="867" y="350">解读已有结果</text>
+                <text x="255" y="395">上下文完整</text>
+                <text x="112" y="430">信息不足</text>
+                <text x="58" y="500">用户补充</text>
+                <text x="170" y="548">需要确认</text>
+                <text x="365" y="548">生成查询</text>
+                <text x="450" y="735">通过</text>
+                <text x="535" y="760">拦截</text>
               </g>
-              <g class="diagram-start"><circle cx="50" cy="320" r="18" /></g>
+              <g class="diagram-start"><circle cx="600" cy="40" r="18" /></g>
               <g class="diagram-node node-main">
-                <rect x="135" y="280" width="180" height="80" rx="10" />
-                <text x="225" y="327">预处理</text>
-              </g>
-              <g class="diagram-node">
-                <rect x="410" y="84" width="170" height="80" rx="10" />
-                <text x="495" y="131">直接回复</text>
-              </g>
-              <g class="diagram-node">
-                <rect x="410" y="204" width="170" height="80" rx="10" />
-                <text x="495" y="251">结果问答</text>
+                <rect x="510" y="100" width="180" height="76" rx="10" />
+                <text x="600" y="145">预处理</text>
               </g>
               <g class="diagram-node node-retrieval">
-                <rect x="410" y="280" width="170" height="80" rx="10" />
-                <text x="495" y="327">检索结构</text>
+                <rect x="170" y="270" width="170" height="76" rx="10" />
+                <text x="255" y="315">检索结构</text>
               </g>
               <g class="diagram-node">
-                <rect x="645" y="280" width="170" height="80" rx="10" />
-                <text x="730" y="327">单库 Agent</text>
+                <rect x="170" y="430" width="170" height="76" rx="10" />
+                <text x="255" y="475">单库 Agent</text>
               </g>
               <g class="diagram-node node-clarify">
-                <rect x="645" y="500" width="170" height="78" rx="10" />
-                <text class="node-kicker" x="730" y="529">信息不足</text>
-                <text x="730" y="558">澄清</text>
+                <rect x="80" y="620" width="170" height="76" rx="10" />
+                <text x="165" y="665">澄清</text>
               </g>
               <g class="diagram-node node-check">
-                <rect x="870" y="280" width="170" height="80" rx="10" />
-                <text x="955" y="327">SQL 校验</text>
+                <rect x="340" y="620" width="170" height="76" rx="10" />
+                <text x="425" y="665">SQL 校验</text>
               </g>
               <g class="diagram-node node-output">
-                <rect x="870" y="104" width="170" height="80" rx="10" />
-                <text x="955" y="151">执行</text>
+                <rect x="340" y="760" width="170" height="76" rx="10" />
+                <text x="425" y="805">执行</text>
               </g>
-              <g class="diagram-end"><circle cx="1120" cy="320" r="21" /><circle cx="1120" cy="320" r="12" /></g>
-              <text class="end-label" x="1120" y="361">结束</text>
+              <g class="diagram-node">
+                <rect x="660" y="620" width="170" height="76" rx="10" />
+                <text x="745" y="665">直接回复</text>
+              </g>
+              <g class="diagram-node">
+                <rect x="900" y="620" width="170" height="76" rx="10" />
+                <text x="985" y="665">结果问答</text>
+              </g>
+              <g class="diagram-node node-state">
+                <rect x="515" y="860" width="170" height="76" rx="10" />
+                <text x="600" y="905">结束</text>
+              </g>
             </svg>
           </div>
         </section>

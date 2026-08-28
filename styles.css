@@ -104,7 +104,7 @@ button { cursor: pointer; }
 .process-diagram .diagram-edges marker path { fill: var(--blue); stroke: none; }
 .process-diagram .diagram-edges .loop-edge { stroke: var(--blue); stroke-dasharray: 7 7; }
 .process-diagram .diagram-node rect { fill: #fff; stroke: #adc2d0; stroke-width: 1.5; }
-.process-diagram .diagram-node text { fill: var(--ink); font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
+.process-diagram .diagram-node text { fill: var(--ink); font-size: 20px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
 .process-diagram .diagram-node .node-kicker { fill: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .12em; }
 .process-diagram .node-main rect, .process-diagram .node-retrieval rect { stroke: var(--blue); stroke-width: 2; }
 .process-diagram .node-check rect { fill: #e7f0f6; stroke: var(--blue); }
@@ -112,7 +112,7 @@ button { cursor: pointer; }
 .process-diagram .node-state rect { fill: var(--blue-deep); stroke: var(--blue-deep); }
 .process-diagram .node-state text { fill: #fff; }
 .process-diagram .node-state .node-kicker { fill: #bcd6e8; }
-.process-diagram .edge-label, .process-diagram .edge-notes text, .process-diagram .end-label { fill: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-anchor: middle; }
+.process-diagram .edge-label, .process-diagram .edge-notes text, .process-diagram .end-label { fill: var(--blue); font-size: 16px; font-weight: 700; letter-spacing: .02em; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
 .process-diagram .node-clarify rect { fill: #fff8e8; stroke: #d9b45a; }
 .process-diagram .node-clarify .node-kicker { fill: #a97910; }
 .process-diagram .diagram-start circle { fill: var(--blue-deep); }
