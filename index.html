@@ -3,12 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="沈丽媛的 AI 解决方案作品集，包含 DealTrace 与 QueryPilot 两个项目案例。"
-    />
+    <meta name="description" content="沈丽媛的 AI 解决方案作品集：DealTrace 与 QueryPilot 项目案例。" />
     <title>沈丽媛｜AI 解决方案作品集</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230c0a09'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3ESL%3C/text%3E%3C/svg%3E" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231a4771'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3ESL%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -18,323 +15,265 @@
 
     <header class="site-header">
       <nav class="nav shell" aria-label="主导航">
-        <a class="brand" href="#profile" aria-label="返回个人概览">
-          <span class="brand-mark" aria-hidden="true">SL</span>
-          <span>沈丽媛</span>
-        </a>
+        <a class="brand" href="#profile"><span class="brand-mark">SL</span><span>沈丽媛</span></a>
         <div class="nav-links">
-          <a href="#profile">个人概览</a>
+          <a href="#projects">项目</a>
           <a href="#dealtrace">DealTrace</a>
           <a href="#querypilot">QueryPilot</a>
         </div>
-        <a class="nav-contact" href="#contact-dialog" data-contact-open>联系我</a>
+        <button class="nav-contact" type="button" data-contact-open>联系方式</button>
       </nav>
     </header>
 
     <main id="main">
-      <section class="profile-section shell" id="profile" aria-labelledby="profile-title">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">AI-NATIVE PORTFOLIO · 2027 届</p>
-            <h1 id="profile-title">
-              <span class="title-line">把业务问题拆成</span>
-              <span class="title-line hero-highlight">可落地、可验证的</span>
-              <span class="title-line title-last">AI 方案。</span>
-            </h1>
-            <div class="identity-row">
-              <div>
-                <p class="identity-name">沈丽媛 <span>杭州 · 2027 应届毕业生</span></p>
-                <p class="identity-school">杭州电子科技大学 · 网络空间安全专业本科</p>
+      <section class="hero shell" id="profile" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">AI SOLUTIONS PORTFOLIO · 2027 届</p>
+          <h1 id="hero-title">把业务问题拆成<br /><span>可落地、可验证</span>的 AI 方案。</h1>
+          <p class="hero-intro">杭州电子科技大学网络空间安全专业，2027 届本科生。</p>
+          <p class="job-intent"><span>求职方向</span>AI 解决方案 / AI 实施顾问 / 售前支持</p>
+          <div class="hero-actions">
+            <a class="button primary" href="assets/沈丽媛-简历.pdf" download="沈丽媛-简历.pdf">下载简历</a>
+            <a class="button secondary" href="#projects">查看代表项目</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/profile-life.jpg" alt="沈丽媛在向日葵花田中的生活照" />
+          <figcaption><span>SHEN LIYUAN</span><strong>杭州 · 2027 届</strong></figcaption>
+        </figure>
+        <div class="hero-facts" aria-label="个人事实">
+          <p class="hero-fact"><span>AI 竞赛</span><strong>浙江省大学生人工智能大赛二等奖</strong></p>
+          <p class="hero-fact"><span>英语</span><strong>CET-6 562</strong> / CET-4 563</p>
+          <p class="hero-fact"><span>奖学金</span><strong>校级奖学金 5 次</strong></p>
+        </div>
+      </section>
+
+      <section class="project-index shell section-pad" id="projects" aria-labelledby="projects-title">
+        <header class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2 id="projects-title">两个项目，分别回答两个业务问题。</h2>
+        </header>
+        <div class="project-index-list">
+          <a class="project-index-item" href="#dealtrace">
+            <span class="project-number">01</span>
+            <div>
+              <p class="project-type">销售沟通</p>
+              <h3>DealTrace</h3>
+              <p>飞书销售群聊事项追踪</p>
+            </div>
+            <div class="project-role">
+              <span>业务设计与原型落地</span>
+              <strong>多轮事项状态管理与原文证据回溯</strong>
+            </div>
+            <span class="project-arrow">查看案例 ↘</span>
+          </a>
+          <a class="project-index-item query" href="#querypilot">
+            <span class="project-number">02</span>
+            <div>
+              <p class="project-type">业务取数</p>
+              <h3>QueryPilot</h3>
+              <p>业务数据智能查询</p>
+            </div>
+            <div class="project-role">
+              <span>方案设计与评测负责人</span>
+              <strong>Schema 检索优化与端到端效果验证</strong>
+            </div>
+            <span class="project-arrow">查看案例 ↘</span>
+          </a>
+        </div>
+      </section>
+
+      <article class="case case-dealtrace" id="dealtrace">
+        <header class="case-hero shell">
+          <div>
+            <p class="eyebrow">CASE 01 · SALES INTELLIGENCE</p>
+            <h2>DealTrace</h2>
+            <p class="case-name">飞书销售群聊事项追踪</p>
+          </div>
+          <div class="case-role">
+            <span>我的角色</span>
+            <strong>业务设计与原型落地</strong>
+            <small>2026.01—2026.04</small>
+          </div>
+        </header>
+
+        <section class="case-part case-problem shell" data-case-part>
+          <div class="part-label"><span>01</span>业务问题</div>
+          <p class="problem-statement">销售沟通信息分散在飞书群聊中。客户的需求、顾虑、承诺和后续动作可能出现在不同时间、不同话题里，单次整理难以持续更新，也很难回到原始消息核对。</p>
+        </section>
+
+        <section class="case-part case-work shell" data-case-part>
+          <div class="part-label"><span>02</span>我的工作</div>
+          <ol class="work-list">
+            <li><span>场景</span><p>梳理销售场景、事项类型和人工确认边界</p></li>
+            <li><span>规则</span><p>定义事项状态及跨轮更新规则</p></li>
+            <li><span>验证</span><p>设计 Agent 链路，构建连续对话评测案例</p></li>
+          </ol>
+        </section>
+
+        <section class="case-part case-flow shell" data-case-part>
+          <div class="part-label"><span>03</span>方案链路</div>
+          <div class="dealtrace-flow" aria-label="DealTrace 方案链路">
+            <div class="flow-node source"><span>输入</span><strong>飞书群聊事件</strong></div>
+            <div class="flow-node workbench"><span>工作台</span><strong>过滤 · 规范化 · 存储</strong></div>
+            <div class="flow-branches">
+              <div class="flow-branch">
+                <div class="flow-node"><span>完整分析</span><strong>分类 · 评分 · 销售建议</strong></div>
+              </div>
+              <div class="flow-branch">
+                <div class="flow-node"><span>增量追踪</span><strong>模型提出事项操作</strong></div>
+                <div class="flow-node"><span>程序校验</span><strong>核对证据与历史状态</strong></div>
+                <div class="flow-node final"><span>状态版本</span><strong>下一轮读取旧状态</strong></div>
               </div>
             </div>
-            <p class="intent-line">
-              <span>求职意向</span>
-              <strong>AI 解决方案</strong><i>/</i><strong>技术交付</strong><i>/</i><strong>售前</strong>
-            </p>
-            <div class="hero-actions" aria-label="联系与简历">
-              <a class="button primary" href="#dealtrace">查看案例</a>
-              <a class="button secondary" href="#contact-dialog" data-contact-open>联系方式</a>
-            </div>
-          </div>
-
-          <aside class="hero-visual" aria-label="沈丽媛的生活照" data-hero-visual>
-            <img
-              class="profile-life"
-              src="assets/profile-life.jpg"
-              alt="沈丽媛在向日葵花田中的生活照"
-            />
-            <p class="photo-note"><strong>HELLO, I'M LIYUAN.</strong><span>把业务问题想清楚，也把方案验证清楚。</span></p>
-          </aside>
-        </div>
-
-        <section class="capability-story" aria-labelledby="capability-title">
-          <div class="capability-intro">
-            <div>
-              <p class="eyebrow">HOW I WORK</p>
-              <h2 id="capability-title">从业务需求出发，<br />把 AI 方案推到可验证。</h2>
-              <p class="capability-lead">我关注的不只是“能不能用 AI”，而是先判断<strong>业务问题、适用边界与验收口径</strong>，再组织方案和评测。</p>
-            </div>
-            <img class="ip-figure ip-path" src="assets/ip-path-v4.png" alt="沿着能力路径向前走的沈丽媛插画形象" loading="lazy" />
-          </div>
-
-          <nav class="ability-path" aria-label="能力路径，点击查看对应案例">
-            <a href="#dealtrace-discovery" data-target="dealtrace-discovery"><span>01</span><strong>需求梳理</strong><small>确认问题与约束</small></a>
-            <a href="#dealtrace-output" data-target="dealtrace-output"><span>02</span><strong>AI 场景判断</strong><small>明确对象与边界</small></a>
-            <a href="#querypilot-context" data-target="querypilot-context"><span>03</span><strong>方案设计与评估</strong><small>组织链路与口径</small></a>
-            <a href="#querypilot-result" data-target="querypilot-result"><span>04</span><strong>效果验证</strong><small>评测、定位与复盘</small></a>
-          </nav>
-
-          <div class="delivery-scene">
-            <img class="ip-figure ip-delivery" src="assets/ip-delivery-v4.png" alt="抱着交付物向前走的沈丽媛插画形象" loading="lazy" />
-            <div class="delivery-copy">
-              <h3>把项目过程沉淀为<br /><strong>可对齐、可决策、可复盘</strong>的成果。</h3>
-              <p>将需求、流程、方案和评测结果转化为结构化材料，为团队沟通、PoC 验证和后续迭代提供依据。</p>
-            </div>
-          </div>
-
-          <div class="background-lines" aria-label="荣誉与语言能力">
-            <p><span>AI 竞赛</span><strong>浙江省大学生人工智能大赛二等奖</strong></p>
-            <p><span>英语</span><strong>CET-6 562 分</strong> · CET-4 563 分 · 具备英文技术资料阅读能力</p>
-            <p><span>荣誉与证书</span>校二等奖学金 1 次 · 校三等奖学金 4 次 · 浙江省高等学校计算机等级考试优秀</p>
           </div>
         </section>
-      </section>
 
-      <section class="case-section" id="dealtrace" aria-labelledby="dealtrace-title" data-case="01">
-        <div class="shell">
-          <header class="case-header">
-            <div>
-              <p class="eyebrow">CASE 01 · SALES INTELLIGENCE</p>
-              <h2 id="dealtrace-title">DealTrace</h2>
-              <p class="case-subtitle">飞书销售对话事项追踪 Agent</p>
-            </div>
-            <div class="case-meta">
-              <p><strong>业务设计与系统实现</strong></p>
-              <p>2026.01—2026.04</p>
-            </div>
-          </header>
-
-          <div class="case-brief">
-            <p>
-              将飞书群聊中的<strong>需求、顾虑与风险</strong>转成可持续跟踪的销售事项，支持<strong>跨轮状态更新与原文回溯</strong>。
-            </p>
-            <p class="result-line">
-              6 类场景 · 6 个案例 · 18 轮对话；关键事项召回率 <strong class="metric">61.1%</strong>，客户状态判断准确率约 <strong class="metric">93%</strong>，所有评估结论均可回溯原始聊天证据。
-            </p>
+        <section class="case-part case-evidence shell" data-case-part>
+          <div class="evidence-head">
+            <div class="part-label"><span>04</span>结果证据</div>
+            <p>以下结果来自小规模内部评测，用于检查短周期多轮追踪能力，不代表长期生产效果。</p>
+          </div>
+          <div class="metric-strip">
+            <p><strong>6 类</strong><span>销售场景</span></p>
+            <p><strong>6 个</strong><span>连续案例</span></p>
+            <p><strong>18 轮</strong><span>连续对话</span></p>
+            <p><strong>61.1%</strong><span>事项变化召回率</span></p>
+            <p><strong>约 93%</strong><span>客户状态判断准确率</span></p>
+            <p><strong>可回溯</strong><span>原始聊天证据</span></p>
           </div>
 
-          <ol class="jd-loop" aria-label="岗位能力闭环">
-            <li><span>01</span><strong>需求分析</strong></li>
-            <li><span>02</span><strong>Agent 方案</strong></li>
-            <li><span>03</span><strong>消息接入</strong></li>
-            <li><span>04</span><strong>评测回归</strong></li>
+          <div class="media-stories">
+            <figure class="media-story">
+              <div class="media-copy"><span>01 / 消息进入</span><h3>先同步新增群聊，再生成分析</h3><p>视频记录从飞书群聊同步到工作台的过程。系统保留消息顺序和角色信息，作为事项识别与状态更新的输入。</p></div>
+              <div class="media-frame"><video src="assets/feishu-sync-clean-v2.mp4" controls muted playsinline preload="metadata"></video></div>
+            </figure>
+            <figure class="media-story reverse">
+              <div class="media-copy"><span>02 / 分析生成</span><h3>一次点击，查看事项和原文依据</h3><p>点击“生成分析”后，页面展示客户状态、识别出的事项和对应原消息，销售可以直接核对结论。</p></div>
+              <div class="media-frame"><video src="assets/dealtrace-generate-analysis-demo.mp4" controls muted playsinline preload="metadata"></video></div>
+            </figure>
+            <figure class="media-story">
+              <div class="media-copy"><span>03 / 跨轮更新</span><h3>新对话更新旧事项，不重复建档</h3><p>第二轮对话到来后，页面列出新增顾虑、待办和风险，并继承已有事项状态。</p></div>
+              <button class="media-frame image-button" type="button" data-lightbox="assets/dealtrace-update.png" aria-label="放大查看跨轮事项更新截图"><img src="assets/dealtrace-update.png" alt="DealTrace 第二轮新增事项与状态更新" loading="lazy" /></button>
+            </figure>
+            <figure class="media-story reverse">
+              <div class="media-copy"><span>04 / 跟进依据</span><h3>把状态记录留给后续跟进</h3><p>状态更新记录、沟通总结和销售建议集中呈现，未确认的要求仍明确保留人工判断。</p></div>
+              <button class="media-frame portrait image-button" type="button" data-lightbox="assets/dealtrace-state.png" aria-label="放大查看状态记录截图"><img src="assets/dealtrace-state.png" alt="DealTrace 状态记录、沟通总结和销售建议" loading="lazy" /></button>
+            </figure>
+          </div>
+        </section>
+      </article>
+
+      <article class="case case-querypilot" id="querypilot">
+        <header class="case-hero shell">
+          <div>
+            <p class="eyebrow">CASE 02 · DATA INTELLIGENCE</p>
+            <h2>QueryPilot</h2>
+            <p class="case-name">业务数据智能查询</p>
+          </div>
+          <div class="case-role">
+            <span>我的角色</span>
+            <strong>方案设计与评测负责人</strong>
+            <small>2026.06—至今</small>
+          </div>
+        </header>
+
+        <section class="case-part case-problem shell" data-case-part>
+          <div class="part-label"><span>01</span>业务问题</div>
+          <p class="problem-statement">销售和运营人员的临时取数依赖报表或技术人员。自然语言中的业务口径可能与数据库字段不一致；即使生成了 SQL，也可能因为 Schema 缺失、字段关联错误或安全风险导致结果不可靠。</p>
+        </section>
+
+        <section class="case-part case-work shell" data-case-part>
+          <div class="part-label"><span>02</span>我的工作</div>
+          <ol class="work-list">
+            <li><span>场景</span><p>梳理业务取数场景和查询流程</p></li>
+            <li><span>方案</span><p>参与设计查询上下文与 Schema 检索方案</p></li>
+            <li><span>评测</span><p>构建 BIRD-80 评测口径</p></li>
+            <li><span>归因</span><p>定位检索、生成和执行阶段的问题</p></li>
           </ol>
+        </section>
 
-          <div class="story-list">
-            <figure class="story-row" id="dealtrace-discovery" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">01 / 05</span>
-                <h3>先在对话里确认需求和边界</h3>
-                <p>从客户表述中确认<strong>沟通记录分散、CRM 对接、数据安全和试用计划</strong>，再决定演示重点。</p>
-              </div>
-              <div class="chat-demo" data-chat-demo aria-label="模拟客户与解决方案顾问的售前沟通">
-                <div class="chat-head">
-                  <span class="chat-logo">CRM</span>
-                  <div><strong>客户 A</strong><small>CRM 对接评估</small></div>
-                  <button class="chat-replay" type="button">重播对话</button>
-                </div>
-                <div class="chat-stream" role="list">
-                  <div class="chat-message customer" role="listitem" style="--message-index: 0"><b>客户</b><p>我们想解决销售沟通记录分散的问题，很多信息都留在个人聊天里。</p></div>
-                  <div class="chat-message consultant" role="listitem" style="--message-index: 1"><b>方案</b><p>了解。现在主要是哪些信息最容易丢失？客户需求、报价，还是跟进时间？</p></div>
-                  <div class="chat-message customer" role="listitem" style="--message-index: 2"><b>客户</b><p>客户需求和承诺最容易遗漏，销售人员也不太容易统一跟进。</p></div>
-                  <div class="chat-message consultant" role="listitem" style="--message-index: 3"><b>方案</b><p>可以重点演示事项提取和跨天状态追踪，看看是否符合你们的流程。</p></div>
-                  <div class="chat-message customer" role="listitem" style="--message-index: 4"><b>客户</b><p>我比较关心现有 CRM 的对接，以及客户数据能不能不出内网。</p></div>
-                  <div class="chat-message consultant" role="listitem" style="--message-index: 5"><b>方案</b><p>先确认 CRM 字段和同步方式，再结合环境评估私有化部署方案。</p></div>
-                  <div class="chat-message customer" role="listitem" style="--message-index: 6"><b>客户</b><p>如果满足数据安全要求，我们愿意先安排一次内部试用。</p></div>
-                  <div class="chat-message consultant" role="listitem" style="--message-index: 7"><b>方案</b><p>好的，我会整理部署说明和试用方案，并安排技术同事参加评估。</p></div>
-                </div>
-              </div>
-            </figure>
-
-            <figure class="story-row reverse" id="dealtrace-sync" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">02 / 05</span>
-                <h3>先把飞书群聊变成可处理的输入</h3>
-                <p>同步当天新增消息，保留客户与销售的对话顺序，为<strong>事项抽取和后续状态更新</strong>提供上下文。</p>
-              </div>
-              <div class="image-frame crop-window" data-expandable>
-                <img src="assets/dealtrace-02-sync.png" alt="DealTrace 工作台显示同步后的飞书群聊记录" loading="lazy" />
-                <button class="image-toggle" type="button" aria-expanded="false">查看全图</button>
-              </div>
-            </figure>
-
-            <figure class="story-row" id="dealtrace-output" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">03 / 05</span>
-                <h3>把识别结果落到事项、待办和证据</h3>
-                <p>系统从对话中提出<strong>需求和待办</strong>，页面同时展示对应原消息，方便销售核对。</p>
-              </div>
-              <div class="image-frame">
-                <img src="assets/dealtrace-03-report.png" alt="DealTrace 分析报告展示客户状态、需求、待办和原文证据" loading="lazy" />
-              </div>
-            </figure>
-
-            <figure class="story-row reverse" id="dealtrace-update" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">04 / 05</span>
-                <h3>新消息到来时，更新原来的事项</h3>
-                <p>第二轮对话不重新生成一份报告，而是在已有事项上<strong>新增顾虑、待办和风险</strong>，并保留状态更新记录。</p>
-              </div>
-              <div class="image-frame">
-                <img src="assets/dealtrace-04-update.png" alt="DealTrace 第二轮更新展示新增顾虑、待办、风险和状态记录" loading="lazy" />
-              </div>
-            </figure>
-
-            <figure class="story-row" id="dealtrace-history" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">05 / 05</span>
-                <h3>把多轮沟通整理成后续跟进依据</h3>
-                <p>集中查看<strong>状态变化、沟通总结和销售建议</strong>，帮助销售确认尚未闭环的事项和下一步动作。</p>
-              </div>
-              <div class="image-frame portrait-frame crop-window" data-expandable>
-                <img src="assets/dealtrace-05-history.png" alt="DealTrace 状态更新记录、沟通总结和销售建议页面" loading="lazy" />
-                <button class="image-toggle" type="button" aria-expanded="false">查看全图</button>
-              </div>
-            </figure>
+        <section class="case-part case-flow shell" data-case-part>
+          <div class="part-label"><span>03</span>方案链路</div>
+          <div class="flow-placeholder">
+            <span>QUERY FLOW</span>
+            <p>方案链路图待补充</p>
+            <small>已保留版面位置，不在信息不足时推测节点或职责。</small>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="case-section query-section" id="querypilot" aria-labelledby="querypilot-title" data-case="02">
-        <div class="shell">
-          <header class="case-header">
-            <div>
-              <p class="eyebrow">CASE 02 · DATA INTELLIGENCE</p>
-              <h2 id="querypilot-title">QueryPilot</h2>
-              <p class="case-subtitle">业务数据智能查询 Agent</p>
-            </div>
-            <div class="case-meta">
-              <p><strong>方案设计与评测负责人</strong></p>
-              <p>2026.06—至今</p>
-            </div>
-          </header>
-
-          <div class="case-brief">
-            <p>
-              面向销售、运营人员的临时取数，将自然语言问题连接到 <strong>Schema 检索、SQL 生成、安全校验与执行返回</strong>。
-            </p>
-            <p class="result-line">
-              必要字段召回率 <strong class="metric">81.01%</strong>，较单一检索提高 <strong class="metric">53.35</strong> 个百分点；补充业务背景后，端到端执行准确率由 <strong class="metric">43.75%</strong> 提升至 <strong class="metric">53.75%</strong>。
-            </p>
+        <section class="case-part case-evidence shell" data-case-part>
+          <div class="evidence-head">
+            <div class="part-label"><span>04</span>结果证据</div>
+            <p>指标来自项目评测记录，用于比较不同检索方案及业务背景信息对结果的影响。</p>
+          </div>
+          <div class="metric-strip query-metrics">
+            <p><strong>81.01%</strong><span>必要字段召回率</span></p>
+            <p><strong>+53.35</strong><span>较单一检索提高百分点</span></p>
+            <p><strong>43.75% → 53.75%</strong><span>端到端执行准确率</span></p>
           </div>
 
-          <ol class="jd-loop" aria-label="岗位能力闭环">
-            <li><span>01</span><strong>取数需求</strong></li>
-            <li><span>02</span><strong>意图与 Schema</strong></li>
-            <li><span>03</span><strong>SQL 安全执行</strong></li>
-            <li><span>04</span><strong>Trace 评测</strong></li>
-          </ol>
-
-          <div class="story-list">
-            <figure class="story-row" id="querypilot-workspace" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">01 / 03</span>
-                <h3>为业务人员保留问题和上下文两个入口</h3>
-                <p>主区域用于自然语言提问，右侧可补充<strong>查询字段和参考结果</strong>，减少业务表达与数据口径之间的偏差。</p>
-              </div>
-              <div class="image-frame wide-frame">
-                <img src="assets/querypilot-01-workspace.png" alt="QueryPilot 对话工作台和本次上下文区域" loading="lazy" />
-              </div>
+          <div class="media-stories">
+            <figure class="media-story">
+              <div class="media-copy"><span>01 / 查询入口</span><h3>自然语言问题与查询上下文并列</h3><p>主区域负责提问，右侧保留本次查询所需的字段和参考结果，方便补充业务口径。</p></div>
+              <button class="media-frame image-button" type="button" data-lightbox="assets/querypilot-workbench.png" aria-label="放大查看 QueryPilot 工作台"><img src="assets/querypilot-workbench.png" alt="QueryPilot 对话工作台与本次上下文" loading="lazy" /></button>
             </figure>
-
-            <figure class="story-row reverse" id="querypilot-context" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">02 / 03</span>
-                <h3>让业务背景进入本次查询</h3>
-                <p>用户可拖入字段与历史结果作为上下文，<strong>缩小查询范围</strong>，给 SQL 生成更明确的口径。</p>
-              </div>
-              <div class="image-frame portrait-frame compact-image crop-window" data-expandable>
-                <img src="assets/querypilot-02-context.png" alt="QueryPilot 本次上下文中已添加查询字段和参考结果" loading="lazy" />
-                <button class="image-toggle" type="button" aria-expanded="false">查看全图</button>
-              </div>
+            <figure class="media-story reverse">
+              <div class="media-copy"><span>02 / 上下文补充</span><h3>把字段和历史结果拖入本次查询</h3><p>用户可以补充查询字段和参考结果，缩小 Schema 检索与后续生成的范围。</p></div>
+              <button class="media-frame portrait image-button" type="button" data-lightbox="assets/querypilot-context.png" aria-label="放大查看 QueryPilot 本次上下文"><img src="assets/querypilot-context.png" alt="QueryPilot 本次上下文中的查询字段和参考结果" loading="lazy" /></button>
             </figure>
-
-            <figure class="story-row" id="querypilot-result" tabindex="-1">
-              <div class="story-copy">
-                <span class="story-index">03 / 03</span>
-                <h3>结果不仅能看，也便于核对</h3>
-                <p>页面同时呈现<strong>查询口径、表格结果、结果说明和 SQL 入口</strong>，方便确认答案是否符合业务问题。</p>
-              </div>
-              <div class="image-frame wide-frame">
-                <img src="assets/querypilot-03-result.png" alt="QueryPilot 返回销售额查询口径、表格结果和结果说明" loading="lazy" />
-              </div>
+            <figure class="media-story">
+              <div class="media-copy"><span>03 / 结果核对</span><h3>结果页同时保留查询口径和数据表</h3><p>页面展示本次查询口径、表格结果、结果说明和 SQL 入口，便于核对答案是否符合业务问题。</p></div>
+              <button class="media-frame image-button" type="button" data-lightbox="assets/querypilot-result.png" aria-label="放大查看 QueryPilot 查询结果"><img src="assets/querypilot-result.png" alt="QueryPilot 查询口径、表格结果和结果说明" loading="lazy" /></button>
             </figure>
           </div>
-        </div>
-      </section>
+        </section>
+      </article>
 
-      <section class="closing-section" aria-labelledby="closing-title">
+      <section class="closing" id="contact" aria-labelledby="closing-title">
         <div class="shell closing-layout">
-          <div class="closing-heading">
+          <div class="closing-copy">
             <p class="eyebrow">ONE LAST NOTE</p>
             <h2 id="closing-title">AI 真正进入业务，<br /><span>靠的不只是模型能力。</span></h2>
+            <div class="closing-lines">
+              <p>我理解的 AI-native，是明确人与系统的工作边界，让模型处理适合自动化的部分，人保留目标判断和关键决策。</p>
+              <p>我希望为团队带来的，是把模糊的业务问题拆成可实现、可验证的任务，并通过评测和复盘不断修正方案。</p>
+            </div>
           </div>
-          <img class="closing-ip" src="assets/ip-looking-up-v9.png" alt="抬头思考的沈丽媛半身插画形象" loading="lazy" />
-          <div class="closing-thoughts">
-            <article class="closing-point closing-point-one">
-              <div>
-                <h3>我怎样看待 AI</h3>
-                <p>AI 的价值不只在于生成答案，更在于帮助团队<strong>理解、拆解和验证复杂问题</strong>；进入真实业务后，数据、证据、权限和人工边界同样重要。</p>
-              </div>
-            </article>
-            <article class="closing-point closing-point-two">
-              <div>
-                <h3>我想成为什么样的人</h3>
-                <p>成为<strong>连接业务、用户与 AI</strong> 的人，听懂真实问题，判断适用场景，把想法转化为可验证的方案。</p>
-              </div>
-            </article>
-            <article class="closing-point closing-point-three">
-              <div>
-                <h3>我希望为团队带来什么</h3>
-                <p>带来<strong>清晰的问题定义、可验证的方案和持续复盘的工作方式</strong>，减少无效尝试，推动 AI 从“能够运行”走向“值得使用”。</p>
-              </div>
-            </article>
-            <a class="closing-contact" href="#contact-dialog" data-contact-open>联系方式 <span aria-hidden="true">↗</span></a>
+          <img class="ip-accent" src="assets/ip-accent.png" alt="沈丽媛的手绘人物形象" loading="lazy" />
+          <div class="contact-actions" aria-label="联系与项目入口">
+            <a href="assets/沈丽媛-简历.pdf" download="沈丽媛-简历.pdf"><span>PDF</span>下载简历</a>
+            <a href="mailto:1347573324@qq.com"><span>MAIL</span>1347573324@qq.com</a>
+            <a href="https://github.com/sheily899" target="_blank" rel="noreferrer"><span>GITHUB</span>个人主页</a>
+            <button type="button" data-contact-open><span>CONTACT</span>联系方式</button>
+            <a href="#profile"><span>TOP</span>返回顶部</a>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="shell footer-inner">
+      <div class="shell">
+        <p>沈丽媛 · AI 解决方案 / AI 实施顾问 / 售前支持</p>
         <div>
-          <p class="footer-name">沈丽媛</p>
-          <p>AI 解决方案 / 技术交付 / 售前</p>
-        </div>
-        <div class="footer-links">
-          <a href="tel:17369963722">17369963722</a>
-          <a href="#contact-dialog" data-contact-open>1347573324@qq.com</a>
-          <a href="#profile">返回顶部 ↑</a>
+          <a href="https://github.com/sheily899/feishu-sales-dealtrace" target="_blank" rel="noreferrer">DealTrace 项目材料</a>
+          <a href="https://github.com/sheily899/querypilot-data-agent" target="_blank" rel="noreferrer">QueryPilot 项目材料</a>
         </div>
       </div>
     </footer>
 
     <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
-      <button class="dialog-close" type="button" data-contact-close aria-label="关闭联系面板">×</button>
-      <p class="eyebrow">LET'S TALK</p>
-      <h2 id="contact-title">联系沈丽媛</h2>
-      <p class="dialog-intro">可以直接复制邮箱地址或手机号码。</p>
-      <div class="contact-detail">
-        <span>邮箱</span>
-        <strong>1347573324@qq.com</strong>
-        <button type="button" data-copy-email>复制邮箱</button>
-      </div>
-      <div class="contact-detail">
-        <span>电话</span>
-        <strong>17369963722</strong>
-        <button type="button" data-copy-phone>复制号码</button>
-      </div>
+      <button class="dialog-close" type="button" data-contact-close aria-label="关闭">×</button>
+      <p class="eyebrow">CONTACT</p>
+      <h2 id="contact-title">联系方式</h2>
+      <div class="contact-detail"><span>邮箱</span><strong>1347573324@qq.com</strong><button type="button" data-copy-email>复制邮箱</button></div>
+      <div class="contact-detail"><span>电话</span><strong>17369963722</strong><button type="button" data-copy-phone>复制号码</button></div>
       <p class="copy-status" aria-live="polite"></p>
+    </dialog>
+
+    <dialog class="lightbox" id="lightbox" aria-label="图片预览">
+      <button type="button" data-lightbox-close aria-label="关闭图片预览">×</button>
+      <img alt="" />
     </dialog>
   </body>
 </html>
