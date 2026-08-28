@@ -140,17 +140,13 @@ button { cursor: pointer; }
 .media-frame.portrait img { max-height: 650px; object-fit: contain; }
 
 .closing { padding-block: 130px; border-top: 1px solid var(--line); background: linear-gradient(120deg, #edf5fa 0%, var(--paper) 48%); }
-.closing-layout { position: relative; min-height: 600px; display: grid; grid-template-columns: 1.05fr .55fr .8fr; gap: 54px; align-items: end; }
+.closing-layout { position: relative; min-height: 600px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 72px; align-items: end; }
 .closing-copy { align-self: start; padding-top: 26px; }
 .closing-copy h2 { margin: 0; max-width: 690px; font-size: clamp(48px, 6vw, 82px); line-height: 1.03; letter-spacing: -.06em; }
 .closing-copy h2 span { color: var(--blue); }
 .closing-lines { max-width: 690px; margin-top: 42px; border-top: 1px solid var(--ink); }
 .closing-lines p { margin: 0; padding: 24px 0; border-bottom: 1px solid var(--line); font-size: 17px; color: #4e4e4b; }
 .ip-accent { width: 100%; max-height: 560px; object-fit: contain; object-position: bottom; filter: drop-shadow(0 24px 30px rgba(35,65,83,.08)); }
-.contact-actions { align-self: center; border-top: 1px solid var(--ink); }
-.contact-actions a, .contact-actions button { width: 100%; min-height: 70px; padding: 17px 0; display: grid; grid-template-columns: 70px 1fr; align-items: center; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; }
-.contact-actions span { color: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .12em; }
-.contact-actions a:hover, .contact-actions button:hover { color: var(--blue); }
 .site-footer { padding-block: 32px; background: var(--ink); color: #fff; font-size: 13px; }
 .site-footer .shell { display: flex; justify-content: space-between; gap: 24px; }
 .site-footer p { margin: 0; color: #c9c9c6; }
@@ -190,7 +186,6 @@ button { cursor: pointer; }
   .media-story.reverse .media-copy { order: 0; }
   .closing-layout { grid-template-columns: 1fr .55fr; align-items: end; }
   .closing-copy { grid-column: 1 / -1; }
-  .contact-actions { align-self: end; }
 }
 
 @media (max-width: 680px) {
