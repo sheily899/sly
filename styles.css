@@ -94,8 +94,9 @@ button { cursor: pointer; }
 .part-label span { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #afc7da; border-radius: 50%; }
 .case-problem { display: grid; grid-template-columns: .55fr 1.45fr; gap: 48px; }
 .problem-statement { margin: 0; max-width: 850px; font-size: clamp(25px, 3vw, 40px); line-height: 1.55; letter-spacing: -.025em; }
-.case-work { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 32px; }
-.case-work .work-list { margin-left: -32px; width: calc(100% + 32px); }
+.case-work { display: block; }
+.case-work .part-label { margin-bottom: 24px; }
+.case-work .work-list { margin-left: 0; width: 100%; }
 .work-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
 .work-list li { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 24px; align-items: center; min-height: 94px; border-bottom: 1px solid var(--line); }
 .work-list li span { color: var(--blue); font-size: 12px; font-weight: 800; letter-spacing: .12em; }
@@ -179,7 +180,8 @@ button { cursor: pointer; }
 .qa-mode [data-reveal] { opacity: 1 !important; transform: none !important; }
 
 @media (max-width: 1200px) and (min-width: 721px) {
-  .case-work { grid-template-columns: max-content minmax(0, 1fr); gap: 24px; }
+  .case-work { display: block; }
+  .case-work .part-label { margin-bottom: 20px; }
   .case-work .work-list { margin-left: 0; width: 100%; min-width: 0; }
   .work-list li { grid-template-columns: max-content minmax(0, 1fr); gap: 16px; }
   .work-list li p { min-width: 0; overflow-wrap: anywhere; }
