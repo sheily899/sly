@@ -4,6 +4,35 @@ const lightbox = document.querySelector("#lightbox");
 const revealItems = document.querySelectorAll(".project-index-item, .case-part, .media-story, .closing-layout");
 
 document.body.classList.add("motion-ready");
+document.querySelectorAll("[data-ability]").forEach((button) => {
+  button.setAttribute("aria-expanded", "false");
+  button.addEventListener("mouseenter", () => {
+    const panel = button.nextElementSibling;
+    if (panel?.hidden) button.click();
+  });
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".ability-evidence").forEach((panel) => {
+      if (panel !== button.nextElementSibling) panel.hidden = true;
+    });
+    document.querySelectorAll("[data-ability]").forEach((item) => {
+      if (item !== button) item.setAttribute("aria-expanded", "false");
+    });
+    const panel = button.nextElementSibling;
+    if (panel) {
+      panel.hidden = !panel.hidden;
+      button.setAttribute("aria-expanded", String(!panel.hidden));
+    }
+  });
+});
+document.querySelectorAll('.ability-evidence a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    document.querySelectorAll('.evidence-focus').forEach((item) => item.classList.remove('evidence-focus'));
+    target.classList.add('evidence-focus');
+  });
+});
 revealItems.forEach((item) => item.setAttribute("data-reveal", ""));
 
 const revealObserver = new IntersectionObserver(
@@ -33,7 +62,6 @@ async function copyValue(value, successText) {
   }
 }
 contactDialog?.querySelector("[data-copy-email]")?.addEventListener("click", () => copyValue("1347573324@qq.com", "邮箱已复制。"));
-contactDialog?.querySelector("[data-copy-phone]")?.addEventListener("click", () => copyValue("17369963722", "手机号码已复制。"));
 
 document.querySelectorAll("[data-lightbox]").forEach((button) => {
   button.addEventListener("click", () => {
